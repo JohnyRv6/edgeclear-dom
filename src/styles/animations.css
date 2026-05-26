@@ -1,0 +1,27 @@
+.flash-up {
+  animation: flashUp 180ms ease-out;
+}
+
+.flash-down {
+  animation: flashDown 180ms ease-out;
+}
+
+@keyframes flashUp {
+  from {
+    background-color: rgba(34, 197, 94, 0.6);
+  }
+
+  to {
+    background-color: transparent;
+  }
+}
+
+@keyframes flashDown {
+  from {
+    background-color: rgba(239, 68, 68, 0.6);
+  }
+
+  to {
+    background-color: transparent;
+  }
+}
